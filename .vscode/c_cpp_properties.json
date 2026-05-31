@@ -1,0 +1,43 @@
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "includePath": [
+                "/root/miniconda3/envs/myenv2/Ascend/cann-8.5.0/aarch64-linux/asc",
+                "/root/miniconda3/envs/myenv2/Ascend/cann-8.5.0/aarch64-linux/asc/include",
+                "/root/miniconda3/envs/myenv2/Ascend/cann-8.5.0/aarch64-linux/asc/include/adv_api",
+                "/root/miniconda3/envs/myenv2/Ascend/cann-8.5.0/aarch64-linux/asc/include/aicpu_api",
+                "/root/miniconda3/envs/myenv2/Ascend/cann-8.5.0/aarch64-linux/asc/include/basic_api",
+                "/root/miniconda3/envs/myenv2/Ascend/cann-8.5.0/aarch64-linux/asc/include/interface",
+                "/root/miniconda3/envs/myenv2/Ascend/cann-8.5.0/aarch64-linux/asc/include/tiling",
+                "/root/miniconda3/envs/myenv2/Ascend/cann-8.5.0/aarch64-linux/asc/include/utils",
+                "/root/miniconda3/envs/myenv2/Ascend/cann-8.5.0/aarch64-linux/asc/impl",
+                "/root/miniconda3/envs/myenv2/Ascend/cann-8.5.0/aarch64-linux/asc/impl/adv_api",
+                "/root/miniconda3/envs/myenv2/Ascend/cann-8.5.0/aarch64-linux/asc/impl/basic_api",
+                "/root/miniconda3/envs/myenv2/Ascend/cann-8.5.0/aarch64-linux/asc/impl/utils",
+                "/root/miniconda3/envs/myenv2/Ascend/cann-8.5.0/aarch64-linux/include",
+                "/root/miniconda3/envs/myenv2/Ascend/cann-8.5.0/aarch64-linux/include/aclnn",
+                "/root/miniconda3/envs/myenv2/Ascend/cann-8.5.0/aarch64-linux/pkg_inc",
+                "/root/miniconda3/envs/myenv2/Ascend/cann-8.5.0/aarch64-linux/pkg_inc/runtime",
+                "/root/miniconda3/envs/myenv2/Ascend/cann-8.5.0/aarch64-linux/pkg_inc/profiling",
+                "/root/miniconda3/envs/myenv2/Ascend/cann-8.5.0/tools/tikicpulib/lib/include"
+            ],
+            "defines": [
+                "__NPU_ARCH__=2201",
+                "ASCENDC_CPU_DEBUG=1",
+                "__device__=",
+                "__launch_bounds__(x)=",
+                "__global__=",
+                "__aicpu__=",
+                "DTYPE_X=void",
+                "DTYPE_Y=void",
+                "DTYPE_Z=void"
+            ],
+            "compilerPath": "/usr/bin/gcc",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "linux-gcc-arm64"
+        }
+    ],
+    "version": 4
+}
