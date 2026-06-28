@@ -28,7 +28,7 @@
                 "__device__=",
                 "__launch_bounds__(x)=",
                 "__global__=",
-                "__aicpu__=",
+                "__aicore__=",
                 "DTYPE_X=void",
                 "DTYPE_Y=void",
                 "DTYPE_Z=void"
